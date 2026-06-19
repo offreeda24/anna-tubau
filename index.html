@@ -1,0 +1,1628 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anna Tubau – Fisioterapia Avanzada | Terrassa</title>
+  <meta name="description" content="Fisioterapia avanzada en Terrassa. Especialista en lesiones deportivas. Ecografía, EPI, neuromodulación, punción seca. Colegiada nº 10323." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" />
+  <style>
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --orange: #E8743B;
+      --orange-light: #F2994A;
+      --orange-pale: #FDF0E8;
+      --black: #111111;
+      --gray-800: #333333;
+      --gray-600: #666666;
+      --gray-300: #CCCCCC;
+      --gray-100: #F5F5F3;
+      --gray-50: #FAFAF8;
+      --white: #FFFFFF;
+      --font: 'Inter', sans-serif;
+      --font-serif: 'Playfair Display', serif;
+      --radius: 16px;
+      --radius-sm: 10px;
+      --max: 1120px;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font);
+      color: var(--gray-800);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ── LANG ── */
+    [data-lang] { display: none; }
+    html[lang="ca"] [data-lang="ca"],
+    html[lang="es"] [data-lang="es"],
+    html[lang="en"] [data-lang="en"] { display: block; }
+    .il [data-lang] { display: none; }
+    html[lang="ca"] .il [data-lang="ca"],
+    html[lang="es"] .il [data-lang="es"],
+    html[lang="en"] .il [data-lang="en"] { display: inline; }
+
+    /* ── NAV ── */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      height: 64px;
+    }
+    .nav-inner {
+      max-width: var(--max); margin: 0 auto; padding: 0 32px;
+      height: 100%;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav-brand {
+      display: flex; flex-direction: column; line-height: 1.15;
+    }
+    .nav-brand .n1 {
+      font-size: 16px; font-weight: 700; color: var(--black); letter-spacing: -0.3px;
+    }
+    .nav-brand .n2 {
+      font-size: 11px; font-weight: 400; color: var(--orange);
+      text-transform: uppercase; letter-spacing: 1.2px;
+    }
+    .nav-links {
+      display: flex; align-items: center; gap: 36px; list-style: none;
+    }
+    .nav-links a {
+      font-size: 14px; font-weight: 500; color: var(--gray-600);
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--black); }
+    .nav-right { display: flex; align-items: center; gap: 20px; }
+    .lang-sw { display: flex; align-items: center; gap: 2px; }
+    .lb {
+      background: none; border: none; cursor: pointer;
+      font-family: var(--font); font-size: 12px; font-weight: 600;
+      color: var(--gray-300); padding: 3px 6px; border-radius: 4px;
+      transition: color 0.2s;
+    }
+    .lb:hover { color: var(--gray-600); }
+    .lb.active { color: var(--black); }
+    .ld { font-size: 11px; color: var(--gray-300); user-select: none; }
+    .nav-cta {
+      background: var(--orange); color: var(--white) !important;
+      padding: 10px 22px; border-radius: 8px;
+      font-size: 14px; font-weight: 600;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .nav-cta:hover { background: #d9682e; transform: translateY(-1px); }
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      background: none; border: none; cursor: pointer; padding: 4px;
+    }
+    .hamburger span { display: block; width: 22px; height: 2px; background: var(--black); border-radius: 2px; }
+
+    /* ── MOBILE MENU ── */
+    .mob-menu {
+      display: none; flex-direction: column; gap: 0;
+      position: fixed; top: 64px; left: 0; right: 0; z-index: 99;
+      background: var(--white); border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+    .mob-menu.open { display: flex; }
+    .mob-menu a {
+      padding: 16px 32px; font-size: 15px; font-weight: 500; color: var(--gray-800);
+      border-bottom: 1px solid rgba(0,0,0,0.05);
+    }
+    .mob-lang { display: flex; gap: 4px; padding: 16px 32px; }
+    .mob-cta { margin: 12px 32px 20px; padding: 14px; text-align: center; background: var(--orange); color: var(--white) !important; border-radius: 8px; font-weight: 600; border-bottom: none !important; }
+
+    /* ── HERO ── */
+    .hero {
+      padding: 140px 32px 100px;
+      background: var(--white);
+    }
+    .hero-inner {
+      max-width: var(--max); margin: 0 auto;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+    }
+    .hero-sup {
+      font-size: 12px; font-weight: 600; letter-spacing: 1.5px;
+      text-transform: uppercase; color: var(--orange);
+      margin-bottom: 20px;
+    }
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(38px, 4.5vw, 58px);
+      font-weight: 700; line-height: 1.1;
+      color: var(--black); letter-spacing: -0.5px;
+      margin-bottom: 24px;
+    }
+    .hero h1 em { font-style: italic; color: var(--orange); }
+    .hero-desc {
+      font-size: 17px; color: var(--gray-600); line-height: 1.75;
+      margin-bottom: 40px; max-width: 440px;
+    }
+    .hero-btns { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-main {
+      display: inline-flex; align-items: center; gap: 9px;
+      background: var(--orange); color: var(--white);
+      padding: 15px 28px; border-radius: 9px;
+      font-size: 15px; font-weight: 600;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-main:hover { background: #d9682e; transform: translateY(-1px); }
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: var(--black); border: 1.5px solid var(--gray-300);
+      padding: 15px 24px; border-radius: 9px;
+      font-size: 15px; font-weight: 500;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-outline:hover { border-color: var(--black); }
+    .hero-meta {
+      display: flex; gap: 32px; margin-top: 48px;
+      padding-top: 36px; border-top: 1px solid rgba(0,0,0,0.07);
+      flex-wrap: wrap;
+    }
+    .meta-item { display: flex; flex-direction: column; gap: 3px; }
+    .meta-num { font-size: 24px; font-weight: 700; color: var(--black); letter-spacing: -0.5px; }
+    .meta-label { font-size: 12px; color: var(--gray-600); }
+
+    /* Hero visual side */
+    .hero-vis {
+      display: flex; justify-content: center; align-items: center;
+    }
+    .hero-img-wrap {
+      position: relative; width: 100%;
+    }
+    .hero-placeholder {
+      width: 100%; aspect-ratio: 4/5;
+      border-radius: 24px;
+      overflow: hidden; position: relative;
+    }
+    .hero-placeholder img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center top;
+      display: block;
+    }
+    .hero-placeholder::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(to bottom, transparent 55%, rgba(0,0,0,0.18) 100%);
+      pointer-events: none;
+    }
+    .hero-badge-float {
+      position: absolute; bottom: 28px; left: 28px; right: 28px;
+      background: var(--white);
+      border-radius: 14px; padding: 18px 20px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+      display: flex; align-items: center; gap: 14px;
+    }
+    .badge-dot {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: var(--orange-pale);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .badge-dot svg { width: 22px; height: 22px; }
+    .badge-text .bt1 { font-size: 14px; font-weight: 700; color: var(--black); }
+    .badge-text .bt2 { font-size: 12px; color: var(--gray-600); margin-top: 1px; }
+    .stars-sm { color: #F59E0B; font-size: 11px; }
+
+    /* ── SECTION COMMONS ── */
+    .section { padding: 88px 32px; }
+    .section-alt { background: var(--gray-50); }
+    .container { max-width: var(--max); margin: 0 auto; }
+    .section-eyebrow {
+      font-size: 11px; font-weight: 700; letter-spacing: 1.8px;
+      text-transform: uppercase; color: var(--orange);
+      margin-bottom: 12px;
+    }
+    .section-h {
+      font-family: var(--font-serif);
+      font-size: clamp(28px, 3.5vw, 42px);
+      font-weight: 700; line-height: 1.15;
+      color: var(--black); letter-spacing: -0.3px;
+    }
+    .section-sub {
+      font-size: 16px; color: var(--gray-600); line-height: 1.75;
+      margin-top: 14px; max-width: 520px;
+    }
+    .sh { margin-bottom: 56px; }
+
+    /* ── TÉCNICAS ── */
+    .tecnicas-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px;
+      background: rgba(0,0,0,0.06);
+      border-radius: var(--radius); overflow: hidden;
+    }
+    .tec {
+      background: var(--white); padding: 36px 32px;
+      transition: background 0.2s;
+    }
+    .tec:hover { background: var(--orange-pale); }
+    .tec-num {
+      font-size: 11px; font-weight: 700; letter-spacing: 1px;
+      color: var(--orange); margin-bottom: 16px;
+    }
+    .tec h3 { font-size: 17px; font-weight: 700; color: var(--black); margin-bottom: 10px; }
+    .tec p { font-size: 14px; color: var(--gray-600); line-height: 1.65; }
+
+    /* ── SOBRE ── */
+    .sobre-inner {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
+    }
+    .sobre-img {
+      width: 100%; aspect-ratio: 3/4;
+      border-radius: 20px;
+      position: relative; overflow: hidden;
+    }
+    .sobre-img img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center;
+      display: block;
+    }
+    .sobre-img::after {
+      content: '';
+      position: absolute; inset: 0;
+      background: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.4) 100%);
+      pointer-events: none;
+    }
+    .sobre-img-label {
+      position: absolute; bottom: 24px; left: 24px; right: 24px; z-index: 1;
+      background: var(--white); border-radius: 12px; padding: 16px 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    }
+    .sobre-img-label .sil1 { font-size: 15px; font-weight: 700; color: var(--black); }
+    .sobre-img-label .sil2 { font-size: 12px; color: var(--orange); margin-top: 2px; }
+    .sobre-content {}
+    .sobre-list { margin-top: 36px; display: flex; flex-direction: column; gap: 28px; }
+    .sobre-item { display: flex; gap: 18px; }
+    .si-num {
+      font-size: 28px; font-weight: 800; color: var(--orange);
+      opacity: 0.25; line-height: 1; flex-shrink: 0; width: 32px;
+    }
+    .si-text h4 { font-size: 15px; font-weight: 700; color: var(--black); margin-bottom: 4px; }
+    .si-text p { font-size: 14px; color: var(--gray-600); line-height: 1.65; }
+
+    /* ── TESTIMONIOS ── */
+    .test-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    }
+    .test-card {
+      border: 1.5px solid rgba(0,0,0,0.07);
+      border-radius: var(--radius); padding: 32px 28px;
+      background: var(--white);
+      display: flex; flex-direction: column; gap: 20px;
+    }
+    .test-stars { color: #F59E0B; font-size: 14px; letter-spacing: 2px; }
+    .test-q {
+      font-size: 15px; color: var(--gray-600); line-height: 1.72;
+      font-style: italic; flex: 1;
+    }
+    .test-who { display: flex; align-items: center; gap: 12px; }
+    .test-ava {
+      width: 36px; height: 36px; border-radius: 50%;
+      background: var(--orange-pale);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px; font-weight: 700; color: var(--orange);
+      flex-shrink: 0;
+    }
+    .test-name { font-size: 14px; font-weight: 700; color: var(--black); }
+    .test-role { font-size: 12px; color: var(--gray-600); }
+
+    /* ── PROCESO ── */
+    .proceso-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 0; position: relative;
+    }
+    .proceso-grid::before {
+      content: '';
+      position: absolute; top: 36px; left: calc(16.66% + 16px); right: calc(16.66% + 16px);
+      height: 1px; background: var(--gray-300); z-index: 0;
+    }
+    .paso {
+      display: flex; flex-direction: column; align-items: center;
+      text-align: center; padding: 0 32px;
+      position: relative; z-index: 1;
+    }
+    .paso-num {
+      width: 72px; height: 72px; border-radius: 50%;
+      background: var(--white); border: 2px solid var(--gray-100);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 24px; position: relative;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.06);
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    .paso:hover .paso-num {
+      border-color: var(--orange); box-shadow: 0 4px 24px rgba(232,116,59,0.15);
+    }
+    .paso-num svg { width: 28px; height: 28px; }
+    .paso-n {
+      position: absolute; top: -8px; right: -8px;
+      width: 22px; height: 22px; border-radius: 50%;
+      background: var(--orange); color: white;
+      font-size: 10px; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .paso h3 { font-size: 17px; font-weight: 700; color: var(--black); margin-bottom: 10px; }
+    .paso p { font-size: 14px; color: var(--gray-600); line-height: 1.65; max-width: 240px; }
+
+    /* ── LESIONES ── */
+    .lesiones-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+    }
+    .lesion-card {
+      border: 1.5px solid rgba(0,0,0,0.07);
+      border-radius: var(--radius-sm); padding: 24px 20px;
+      background: var(--white);
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+      cursor: default;
+    }
+    .lesion-card:hover {
+      border-color: var(--orange); transform: translateY(-3px);
+      box-shadow: 0 8px 24px rgba(232,116,59,0.1);
+    }
+    .lesion-icon {
+      width: 40px; height: 40px; border-radius: 9px;
+      background: var(--orange-pale);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 14px;
+    }
+    .lesion-icon svg { width: 20px; height: 20px; }
+    .lesion-card h4 { font-size: 14px; font-weight: 700; color: var(--black); margin-bottom: 6px; }
+    .lesion-card p { font-size: 13px; color: var(--gray-600); line-height: 1.55; }
+
+    /* ── FAQ ── */
+    .faq-list { max-width: 720px; margin: 0 auto; display: flex; flex-direction: column; gap: 0; }
+    .faq-item {
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+    .faq-item:first-child { border-top: 1px solid rgba(0,0,0,0.08); }
+    .faq-q {
+      width: 100%; background: none; border: none; cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 22px 0; text-align: left;
+      font-family: var(--font); font-size: 16px; font-weight: 600; color: var(--black);
+      transition: color 0.2s;
+    }
+    .faq-q:hover { color: var(--orange); }
+    .faq-icon {
+      width: 28px; height: 28px; border-radius: 50%; flex-shrink: 0;
+      background: var(--gray-100);
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s, transform 0.3s;
+    }
+    .faq-icon svg { width: 14px; height: 14px; transition: transform 0.3s; }
+    .faq-item.open .faq-icon { background: var(--orange); }
+    .faq-item.open .faq-icon svg { transform: rotate(45deg); }
+    .faq-item.open .faq-icon svg path { stroke: white; }
+    .faq-a {
+      overflow: hidden; max-height: 0;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+      padding: 0;
+    }
+    .faq-a-inner {
+      font-size: 15px; color: var(--gray-600); line-height: 1.75;
+      padding-bottom: 22px;
+    }
+    .faq-item.open .faq-a { max-height: 300px; }
+
+    /* ── BANNER ── */
+    .banner {
+      background: var(--orange); padding: 72px 32px; text-align: center;
+    }
+    .banner h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(26px, 3.5vw, 42px);
+      font-weight: 700; color: var(--white);
+      letter-spacing: -0.3px; margin-bottom: 12px;
+    }
+    .banner p { font-size: 17px; color: rgba(255,255,255,0.8); margin-bottom: 36px; }
+    .btn-wa {
+      display: inline-flex; align-items: center; gap: 10px;
+      background: var(--white); color: var(--orange);
+      padding: 16px 32px; border-radius: 9px;
+      font-size: 16px; font-weight: 700;
+      transition: transform 0.15s, box-shadow 0.15s;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    .btn-wa:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(0,0,0,0.15); }
+
+    /* ── UBICACIÓN ── */
+    .ubic-inner {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start;
+    }
+    .ubic-rows { display: flex; flex-direction: column; gap: 24px; }
+    .ubic-row { display: flex; gap: 16px; align-items: flex-start; }
+    .ubic-icon {
+      width: 40px; height: 40px; border-radius: 10px;
+      background: var(--orange-pale);
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .ubic-icon svg { width: 18px; height: 18px; }
+    .ubic-row h4 { font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--gray-300); margin-bottom: 4px; }
+    .ubic-row p { font-size: 15px; font-weight: 500; color: var(--black); line-height: 1.5; }
+    .ubic-row a { color: var(--orange); font-size: 15px; font-weight: 600; }
+    .map-box {
+      border-radius: var(--radius); overflow: hidden;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08); height: 380px;
+    }
+    .map-box iframe { width: 100%; height: 100%; border: none; display: block; }
+
+    /* ── CALENDLY ── */
+    .cal-wrap {
+      max-width: 900px; margin: 0 auto;
+      border-radius: var(--radius); overflow: hidden;
+      box-shadow: 0 4px 32px rgba(0,0,0,0.06);
+      border: 1px solid rgba(0,0,0,0.07);
+    }
+
+    /* ── FOOTER ── */
+    .footer { background: var(--black); padding: 56px 32px 32px; }
+    .footer-inner {
+      max-width: var(--max); margin: 0 auto;
+      display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 48px;
+    }
+    .footer-brand .n1 { font-size: 16px; font-weight: 700; color: var(--white); }
+    .footer-brand .n2 { font-size: 11px; color: var(--orange); text-transform: uppercase; letter-spacing: 1.2px; margin-top: 2px; }
+    .footer-brand p { font-size: 14px; color: rgba(255,255,255,0.4); line-height: 1.7; margin-top: 14px; max-width: 250px; }
+    .fc h4 { font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 16px; }
+    .fc ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+    .fc ul a { font-size: 14px; color: rgba(255,255,255,0.55); transition: color 0.2s; }
+    .fc ul a:hover { color: var(--white); }
+    .nav-ig {
+      display: flex; align-items: center;
+      color: var(--gray-300); transition: color 0.2s;
+    }
+    .nav-ig:hover { color: var(--orange); }
+    @media (max-width: 768px) { .nav-ig { display: none; } }
+
+    .footer-social { margin-top: 20px; }
+    .footer-social a {
+      display: inline-flex; align-items: center; gap: 8px;
+      color: rgba(255,255,255,0.5); font-size: 13px; font-weight: 500;
+      transition: color 0.2s;
+    }
+    .footer-social a:hover { color: var(--white); }
+    .footer-social svg { width: 16px; height: 16px; }
+
+    .footer-bot {
+      max-width: var(--max); margin: 32px auto 0;
+      padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.07);
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+      font-size: 13px; color: rgba(255,255,255,0.25);
+    }
+
+    /* ── WA FLOAT ── */
+    .wa-float {
+      position: fixed; bottom: 28px; right: 28px; z-index: 200;
+      width: 52px; height: 52px; border-radius: 50%;
+      background: #25D366;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .wa-float:hover { transform: scale(1.08); box-shadow: 0 8px 30px rgba(37,211,102,0.45); }
+    .wa-float svg { width: 26px; height: 26px; }
+
+    /* ── REVEAL ── */
+    .r { opacity: 0; transform: translateY(20px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .r.v { opacity: 1; transform: translateY(0); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .tecnicas-grid { grid-template-columns: repeat(2, 1fr); }
+      .test-grid { grid-template-columns: repeat(2, 1fr); }
+      .lesiones-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .proceso-grid { grid-template-columns: 1fr; gap: 40px; }
+      .proceso-grid::before { display: none; }
+      .paso { padding: 0; align-items: flex-start; text-align: left; flex-direction: row; gap: 20px; }
+      .paso-num { flex-shrink: 0; margin-bottom: 0; }
+      .paso p { max-width: 100%; }
+      .lesiones-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      .nav-links, .nav-right > .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .hero-inner { grid-template-columns: 1fr; gap: 48px; }
+      .hero-vis { order: -1; }
+      .sobre-inner { grid-template-columns: 1fr; gap: 40px; }
+      .ubic-inner { grid-template-columns: 1fr; }
+      .footer-inner { grid-template-columns: 1fr; gap: 32px; }
+      .tecnicas-grid { grid-template-columns: 1fr; }
+      .test-grid { grid-template-columns: 1fr; }
+      .hero { padding: 110px 24px 72px; }
+      .section { padding: 64px 24px; }
+    }
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 34px; }
+      .hero-btns { flex-direction: column; }
+      .btn-main, .btn-outline { justify-content: center; }
+      .hero-meta { gap: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-brand">
+      <span class="n1">Anna Tubau</span>
+      <span class="n2 il">
+        <span data-lang="ca">Fisioteràpia Avançada</span>
+        <span data-lang="es">Fisioterapia Avanzada</span>
+        <span data-lang="en">Advanced Physiotherapy</span>
+      </span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#tecnicas" class="il">
+        <span data-lang="ca">Tècniques</span>
+        <span data-lang="es">Técnicas</span>
+        <span data-lang="en">Techniques</span>
+      </a></li>
+      <li><a href="#sobre" class="il">
+        <span data-lang="ca">Sobre mi</span>
+        <span data-lang="es">Sobre mí</span>
+        <span data-lang="en">About</span>
+      </a></li>
+      <li><a href="#testimonios" class="il">
+        <span data-lang="ca">Testimonis</span>
+        <span data-lang="es">Testimonios</span>
+        <span data-lang="en">Reviews</span>
+      </a></li>
+      <li><a href="#ubicacion" class="il">
+        <span data-lang="ca">Ubicació</span>
+        <span data-lang="es">Ubicación</span>
+        <span data-lang="en">Location</span>
+      </a></li>
+    </ul>
+    <div class="nav-right">
+        <a href="https://www.instagram.com/fisioterapia_anna_tubau/" target="_blank" rel="noopener" aria-label="Instagram" class="nav-ig">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="20" height="20" rx="6" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+          </svg>
+        </a>
+      <div class="lang-sw">
+        <button class="lb" data-t="ca" onclick="setLang('ca')">CA</button>
+        <span class="ld">|</span>
+        <button class="lb active" data-t="es" onclick="setLang('es')">ES</button>
+        <span class="ld">|</span>
+        <button class="lb" data-t="en" onclick="setLang('en')">EN</button>
+      </div>
+      <a href="#reserva" class="nav-cta il">
+        <span data-lang="ca">Reservar cita</span>
+        <span data-lang="es">Reservar cita</span>
+        <span data-lang="en">Book now</span>
+      </a>
+      <button class="hamburger" id="hbg" onclick="toggleMenu()" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<nav class="mob-menu" id="mobMenu">
+  <a href="#tecnicas" onclick="toggleMenu()" class="il">
+    <span data-lang="ca">Tècniques</span><span data-lang="es">Técnicas</span><span data-lang="en">Techniques</span>
+  </a>
+  <a href="#sobre" onclick="toggleMenu()" class="il">
+    <span data-lang="ca">Sobre mi</span><span data-lang="es">Sobre mí</span><span data-lang="en">About</span>
+  </a>
+  <a href="#testimonios" onclick="toggleMenu()" class="il">
+    <span data-lang="ca">Testimonis</span><span data-lang="es">Testimonios</span><span data-lang="en">Reviews</span>
+  </a>
+  <a href="#ubicacion" onclick="toggleMenu()" class="il">
+    <span data-lang="ca">Ubicació</span><span data-lang="es">Ubicación</span><span data-lang="en">Location</span>
+  </a>
+  <div class="mob-lang">
+    <button class="lb" data-t="ca" onclick="setLang('ca')">CA</button>
+    <span class="ld">|</span>
+    <button class="lb active" data-t="es" onclick="setLang('es')">ES</button>
+    <span class="ld">|</span>
+    <button class="lb" data-t="en" onclick="setLang('en')">EN</button>
+  </div>
+  <a href="#reserva" class="mob-cta il" onclick="toggleMenu()">
+    <span data-lang="ca">Reservar cita</span><span data-lang="es">Reservar cita</span><span data-lang="en">Book now</span>
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-inner">
+    <div>
+      <p class="hero-sup il">
+        <span data-lang="ca">Terrassa · Col·legiada nº 10323</span>
+        <span data-lang="es">Terrassa · Colegiada nº 10323</span>
+        <span data-lang="en">Terrassa · Reg. nº 10323</span>
+      </p>
+
+      <div data-lang="ca">
+        <h1>Recupera't més ràpid.<br /><em>Torna a entrenar.</em></h1>
+        <p class="hero-desc">Fisioteràpia avançada especialitzada en lesions esportives. Diagnòstic per ecografia, tractament individualitzat i les tècniques més efectives per tornar al rendiment màxim.</p>
+      </div>
+      <div data-lang="es">
+        <h1>Recupera más rápido.<br /><em>Vuelve a entrenar.</em></h1>
+        <p class="hero-desc">Fisioterapia avanzada especializada en lesiones deportivas. Diagnóstico por ecografía, tratamiento individualizado y las técnicas más efectivas para volver al máximo rendimiento.</p>
+      </div>
+      <div data-lang="en">
+        <h1>Recover faster.<br /><em>Get back to training.</em></h1>
+        <p class="hero-desc">Advanced physiotherapy specialised in sports injuries. Ultrasound diagnosis, personalised treatment and the most effective techniques to return to peak performance.</p>
+      </div>
+
+      <div class="hero-btns">
+        <a href="https://wa.me/34670831112" class="btn-main" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="white"/>
+            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.533 5.854L.057 23.944a.5.5 0 00.599.6l6.207-1.46A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.805 9.805 0 01-5.028-1.381l-.36-.214-3.734.879.941-3.637-.234-.373A9.764 9.764 0 012.182 12C2.182 6.573 6.573 2.182 12 2.182c5.427 0 9.818 4.391 9.818 9.818 0 5.427-4.391 9.818-9.818 9.818z" fill="white"/>
+          </svg>
+          <span class="il">
+            <span data-lang="ca">WhatsApp</span>
+            <span data-lang="es">WhatsApp</span>
+            <span data-lang="en">WhatsApp</span>
+          </span>
+        </a>
+        <a href="#reserva" class="btn-outline il">
+          <span data-lang="ca">Reservar cita</span>
+          <span data-lang="es">Reservar cita</span>
+          <span data-lang="en">Book online</span>
+        </a>
+      </div>
+
+      <div class="hero-meta">
+        <div class="meta-item">
+          <span class="meta-num">5/5</span>
+          <span class="meta-label il">
+            <span data-lang="ca">Valoració Google</span>
+            <span data-lang="es">Valoración Google</span>
+            <span data-lang="en">Google Rating</span>
+          </span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-num">8+</span>
+          <span class="meta-label il">
+            <span data-lang="ca">Tècniques avançades</span>
+            <span data-lang="es">Técnicas avanzadas</span>
+            <span data-lang="en">Advanced techniques</span>
+          </span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-num">100%</span>
+          <span class="meta-label il">
+            <span data-lang="ca">Individual</span>
+            <span data-lang="es">Individual</span>
+            <span data-lang="en">Personalised</span>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-vis">
+      <div class="hero-img-wrap">
+        <div class="hero-placeholder">
+          <img
+            src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80&fit=crop&crop=top"
+            alt="Fisioterapeuta realizando tratamiento deportivo"
+            loading="eager"
+          />
+        </div>
+        <div class="hero-badge-float">
+          <div class="badge-dot">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M9 12l2 2 4-4M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div class="badge-text">
+            <p class="bt1 il">
+              <span data-lang="ca">Especialista en lesions esportives</span>
+              <span data-lang="es">Especialista en lesiones deportivas</span>
+              <span data-lang="en">Sports injury specialist</span>
+            </p>
+            <p class="bt2"><span class="stars-sm">★★★★★</span> Google Reviews</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TÉCNICAS -->
+<section class="section section-alt" id="tecnicas">
+  <div class="container">
+    <div class="sh r">
+      <p class="section-eyebrow il">
+        <span data-lang="ca">Tècniques avançades</span>
+        <span data-lang="es">Técnicas avanzadas</span>
+        <span data-lang="en">Advanced techniques</span>
+      </p>
+      <h2 class="section-h il">
+        <span data-lang="ca">Cada tractament, dissenyat per a tu</span>
+        <span data-lang="es">Cada tratamiento, diseñado para ti</span>
+        <span data-lang="en">Every treatment, designed for you</span>
+      </h2>
+      <p class="section-sub il">
+        <span data-lang="ca">Combinem les tècniques més efectives per resoldre la teva patologia en el menor temps possible. Sense protocols genèrics.</span>
+        <span data-lang="es">Combinamos las técnicas más efectivas para resolver tu patología en el menor tiempo posible. Sin protocolos genéricos.</span>
+        <span data-lang="en">We combine the most effective techniques to resolve your condition as fast as possible. No generic protocols.</span>
+      </p>
+    </div>
+    <div class="tecnicas-grid r">
+
+      <div class="tec">
+        <p class="tec-num">01</p>
+        <h3 class="il">
+          <span data-lang="ca">Ecografia musculoesquelètica</span>
+          <span data-lang="es">Ecografía musculoesquelética</span>
+          <span data-lang="en">Musculoskeletal ultrasound</span>
+        </h3>
+        <p class="il">
+          <span data-lang="ca">Diagnòstic per imatge en temps real a la mateixa consulta. Identifiquem la lesió exacta per aplicar el tractament correcte des del primer dia.</span>
+          <span data-lang="es">Diagnóstico por imagen en tiempo real en la propia consulta. Identificamos la lesión exacta para aplicar el tratamiento correcto desde el primer día.</span>
+          <span data-lang="en">Real-time imaging in the clinic itself. We identify the exact injury to apply the right treatment from day one.</span>
+        </p>
+      </div>
+
+      <div class="tec">
+        <p class="tec-num">02</p>
+        <h3 class="il">
+          <span data-lang="ca">Neuromodulació</span>
+          <span data-lang="es">Neuromodulación</span>
+          <span data-lang="en">Neuromodulation</span>
+        </h3>
+        <p class="il">
+          <span data-lang="ca">Estimulació del sistema nerviós per modular el dolor crònic i la sensibilització central. Eficaç en dolors persistents que no responen al tractament convencional.</span>
+          <span data-lang="es">Estimulación del sistema nervioso para modular el dolor crónico y la sensibilización central. Eficaz en dolores persistentes que no responden al tratamiento convencional.</span>
+          <span data-lang="en">Nervous system stimulation to modulate chronic pain and central sensitisation. Effective for persistent pain that doesn't respond to conventional treatment.</span>
+        </p>
+      </div>
+
+      <div class="tec">
+        <p class="tec-num">03</p>
+        <h3>EPI <span class="il">
+          <span data-lang="ca">— Electròlisi Percutània Intratisular</span>
+          <span data-lang="es">— Electrólisis Percutánea Intratisular</span>
+          <span data-lang="en">— Percutaneous Intratissue Electrolysis</span>
+        </span></h3>
+        <p class="il">
+          <span data-lang="ca">Tècnica de precisió que estimula la regeneració tissular mitjançant corrent galvànic. Resultat especialment eficaç en tendinopaties i cicatrius fibroses.</span>
+          <span data-lang="es">Técnica de precisión que estimula la regeneración tisular mediante corriente galvánica. Resultado especialmente eficaz en tendinopatías y cicatrices fibrosas.</span>
+          <span data-lang="en">Precision technique that stimulates tissue regeneration via galvanic current. Particularly effective in tendinopathies and fibrous scar tissue.</span>
+        </p>
+      </div>
+
+      <div class="tec">
+        <p class="tec-num">04</p>
+        <h3 class="il">
+          <span data-lang="ca">Punció seca</span>
+          <span data-lang="es">Punción seca</span>
+          <span data-lang="en">Dry needling</span>
+        </h3>
+        <p class="il">
+          <span data-lang="ca">Inserció de filiformes en punts gatell miofascials per alliberar contractures profundes. Resultat immediat en tensions musculars cròniques que no responen al massatge.</span>
+          <span data-lang="es">Inserción de filiformes en puntos gatillo miofasciales para liberar contracturas profundas. Resultado inmediato en tensiones musculares crónicas que no responden al masaje.</span>
+          <span data-lang="en">Filiform needles inserted into myofascial trigger points to release deep contractures. Immediate results for chronic muscle tension unresponsive to massage.</span>
+        </p>
+      </div>
+
+      <div class="tec">
+        <p class="tec-num">05</p>
+        <h3 class="il">
+          <span data-lang="ca">Diatèrmia profunda</span>
+          <span data-lang="es">Diatermia profunda</span>
+          <span data-lang="en">Deep diathermy</span>
+        </h3>
+        <p class="il">
+          <span data-lang="ca">Calor profunda per radiofreqüència que activa la circulació i accelera la reparació tissular. Ideal en lesions musculars agudes i cròniques.</span>
+          <span data-lang="es">Calor profundo por radiofrecuencia que activa la circulación y acelera la reparación tisular. Ideal en lesiones musculares agudas y crónicas.</span>
+          <span data-lang="en">Deep radiofrequency heat that activates circulation and accelerates tissue repair. Ideal for acute and chronic muscle injuries.</span>
+        </p>
+      </div>
+
+      <div class="tec">
+        <p class="tec-num">06</p>
+        <h3 class="il">
+          <span data-lang="ca">Tècniques manipulatives</span>
+          <span data-lang="es">Técnicas manipulativas</span>
+          <span data-lang="en">Manual therapy</span>
+        </h3>
+        <p class="il">
+          <span data-lang="ca">Mobilitzacions articulars, manipulacions vertebrals i tècniques miofascials. Restaurem la mobilitat i corregim les disfuncions que perpetuen la lesió.</span>
+          <span data-lang="es">Movilizaciones articulares, manipulaciones vertebrales y técnicas miofasciales. Restauramos la movilidad y corregimos las disfunciones que perpetúan la lesión.</span>
+          <span data-lang="en">Joint mobilisations, spinal manipulations and myofascial techniques. We restore mobility and correct the dysfunctions that perpetuate the injury.</span>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESO -->
+<section class="section" id="proceso">
+  <div class="container">
+    <div class="sh r" style="text-align:center">
+      <p class="section-eyebrow il">
+        <span data-lang="ca">Com funciona</span>
+        <span data-lang="es">Cómo funciona</span>
+        <span data-lang="en">How it works</span>
+      </p>
+      <h2 class="section-h il">
+        <span data-lang="ca">Del dolor al <em style="font-style:italic;color:var(--orange)">rendiment màxim</em></span>
+        <span data-lang="es">Del dolor al <em style="font-style:italic;color:var(--orange)">máximo rendimiento</em></span>
+        <span data-lang="en">From pain to <em style="font-style:italic;color:var(--orange)">peak performance</em></span>
+      </h2>
+    </div>
+    <div class="proceso-grid r">
+
+      <div class="paso">
+        <div class="paso-num">
+          <span class="paso-n">1</span>
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M9 3H5a2 2 0 00-2 2v14a2 2 0 002 2h4M9 3v18" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M19 8c1.333 1.333 1.333 5.333 0 8" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M21 5c2.667 2.667 2.667 12 0 14" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <h3 class="il">
+          <span data-lang="ca">Diagnòstic precís</span>
+          <span data-lang="es">Diagnóstico preciso</span>
+          <span data-lang="en">Precise diagnosis</span>
+        </h3>
+        <p class="il">
+          <span data-lang="ca">Primera visita amb ecografia musculoesquelètica. Identifiquem exactament la lesió sense proves externes ni esperes.</span>
+          <span data-lang="es">Primera visita con ecografía musculoesquelética. Identificamos exactamente la lesión sin pruebas externas ni esperas.</span>
+          <span data-lang="en">First visit with musculoskeletal ultrasound. We identify the exact injury with no external tests or waiting times.</span>
+        </p>
+      </div>
+
+      <div class="paso">
+        <div class="paso-num">
+          <span class="paso-n">2</span>
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 2L12 22" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M7 12c1.5-1.5 7.5-1.5 9 0" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M7 16c1.5-1.5 7.5-1.5 9 0" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/>
+            <path d="M8 6l4-4 4 4" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="il">
+          <span data-lang="ca">Tractament a mida</span>
+          <span data-lang="es">Tratamiento a medida</span>
+          <span data-lang="en">Tailored treatment</span>
+        </h3>
+        <p class="il">
+          <span data-lang="ca">Combinem les tècniques òptimes per al teu cas: EPI, punció seca, diatèrmia, neuromodulació... La millor eina per a cada lesió.</span>
+          <span data-lang="es">Combinamos las técnicas óptimas para tu caso: EPI, punción seca, diatermia, neuromodulación... La mejor herramienta para cada lesión.</span>
+          <span data-lang="en">We combine the optimal techniques for your case: EPI, dry needling, diathermy, neuromodulation... The best tool for each injury.</span>
+        </p>
+      </div>
+
+      <div class="paso">
+        <div class="paso-num">
+          <span class="paso-n">3</span>
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M13 10V3L4 14h7v7l9-11h-7z" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="il">
+          <span data-lang="ca">Tornada al rendiment</span>
+          <span data-lang="es">Vuelta al rendimiento</span>
+          <span data-lang="en">Back to performance</span>
+        </h3>
+        <p class="il">
+          <span data-lang="ca">Tornes a entrenar i competir en el menor temps possible. Amb pauta d'exercicis per prevenir recaigudes.</span>
+          <span data-lang="es">Vuelves a entrenar y competir en el menor tiempo posible. Con pauta de ejercicios para prevenir recaídas.</span>
+          <span data-lang="en">You return to training and competing in the shortest time possible. With an exercise plan to prevent relapses.</span>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- LESIONES -->
+<section class="section section-alt" id="lesiones">
+  <div class="container">
+    <div class="sh r">
+      <p class="section-eyebrow il">
+        <span data-lang="ca">Patologies</span>
+        <span data-lang="es">Patologías</span>
+        <span data-lang="en">Conditions</span>
+      </p>
+      <h2 class="section-h il">
+        <span data-lang="ca">Lesions que tractem</span>
+        <span data-lang="es">Lesiones que tratamos</span>
+        <span data-lang="en">Conditions we treat</span>
+      </h2>
+      <p class="section-sub il">
+        <span data-lang="ca">Especialitzats en lesions de l'esportista, però tractant qualsevol patologia de l'aparell locomotor.</span>
+        <span data-lang="es">Especializados en lesiones del deportista, pero tratando cualquier patología del aparato locomotor.</span>
+        <span data-lang="en">Specialised in sports injuries, but treating any musculoskeletal condition.</span>
+      </p>
+    </div>
+    <div class="lesiones-grid r">
+
+      <div class="lesion-card">
+        <div class="lesion-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2c-1 3-4 5-4 9a4 4 0 008 0c0-4-3-6-4-9z" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/><path d="M9.5 14.5c0 0 .5 3 2.5 3s2.5-3 2.5-3" stroke="#E8743B" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h4 class="il">
+          <span data-lang="ca">Ruptura fibril·lar</span>
+          <span data-lang="es">Rotura fibrilar</span>
+          <span data-lang="en">Muscle tear</span>
+        </h4>
+        <p class="il">
+          <span data-lang="ca">Recuperació ràpida amb diagnòstic per ecografia i tractament específic des del dia 1.</span>
+          <span data-lang="es">Recuperación rápida con diagnóstico por ecografía y tratamiento específico desde el día 1.</span>
+          <span data-lang="en">Fast recovery with ultrasound diagnosis and targeted treatment from day 1.</span>
+        </p>
+      </div>
+
+      <div class="lesion-card">
+        <div class="lesion-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="#E8743B" stroke-width="1.8"/><path d="M12 5v2M12 17v2M5 12h2M17 12h2M7.05 7.05l1.41 1.41M15.54 15.54l1.41 1.41M7.05 16.95l1.41-1.41M15.54 8.46l1.41-1.41" stroke="#E8743B" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <h4 class="il">
+          <span data-lang="ca">Tendinopaties</span>
+          <span data-lang="es">Tendinopatías</span>
+          <span data-lang="en">Tendinopathies</span>
+        </h4>
+        <p class="il">
+          <span data-lang="ca">Tendinitis rotuliana, aquil·lea, del maneguet rotador... EPI guiada per ecografia per regenerar el teixit.</span>
+          <span data-lang="es">Tendinitis rotuliana, aquílea, del manguito rotador... EPI guiada por ecografía para regenerar el tejido.</span>
+          <span data-lang="en">Patellar, Achilles, rotator cuff tendinitis... Ultrasound-guided EPI to regenerate tissue.</span>
+        </p>
+      </div>
+
+      <div class="lesion-card">
+        <div class="lesion-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M9 3L5 7l4 4M15 21l4-4-4-4M5 7h14M5 17h14" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h4 class="il">
+          <span data-lang="ca">Esguinços</span>
+          <span data-lang="es">Esguinces</span>
+          <span data-lang="en">Sprains</span>
+        </h4>
+        <p class="il">
+          <span data-lang="ca">Turmell, genoll, canell. Avaluació lligamentosa precisa i protocols de recuperació funcional progressiva.</span>
+          <span data-lang="es">Tobillo, rodilla, muñeca. Evaluación ligamentosa precisa y protocolos de recuperación funcional progresiva.</span>
+          <span data-lang="en">Ankle, knee, wrist. Precise ligament assessment and progressive functional recovery protocols.</span>
+        </p>
+      </div>
+
+      <div class="lesion-card">
+        <div class="lesion-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h4 class="il">
+          <span data-lang="ca">Lumbàlgies i cervicàlgies</span>
+          <span data-lang="es">Lumbalgias y cervicalgias</span>
+          <span data-lang="en">Back & neck pain</span>
+        </h4>
+        <p class="il">
+          <span data-lang="ca">Dolor lumbar, cervical i ciàtica. Tècniques manipulatives, punció seca i neuromodulació per eliminar el dolor.</span>
+          <span data-lang="es">Dolor lumbar, cervical y ciática. Técnicas manipulativas, punción seca y neuromodulación para eliminar el dolor.</span>
+          <span data-lang="en">Lower back, neck and sciatic pain. Manual therapy, dry needling and neuromodulation to eliminate pain.</span>
+        </p>
+      </div>
+
+      <div class="lesion-card">
+        <div class="lesion-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M7 20l5-16 5 16M6 15h12" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h4 class="il">
+          <span data-lang="ca">Fascitis plantar</span>
+          <span data-lang="es">Fascitis plantar</span>
+          <span data-lang="en">Plantar fasciitis</span>
+        </h4>
+        <p class="il">
+          <span data-lang="ca">Dolor al taló i la planta del peu. EPI i ondas de xoc per resoldre la inflamació crònica i tornar a córrer.</span>
+          <span data-lang="es">Dolor en el talón y la planta del pie. EPI y ondas de choque para resolver la inflamación crónica y volver a correr.</span>
+          <span data-lang="en">Heel and sole pain. EPI and shock waves to resolve chronic inflammation and get back to running.</span>
+        </p>
+      </div>
+
+      <div class="lesion-card">
+        <div class="lesion-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h4 class="il">
+          <span data-lang="ca">Lesions postquirúrgiques</span>
+          <span data-lang="es">Lesiones postquirúrgicas</span>
+          <span data-lang="en">Post-surgical recovery</span>
+        </h4>
+        <p class="il">
+          <span data-lang="ca">Rehabilitació especialitzada després d'operació de lligaments, meniscs o intervencions musculars.</span>
+          <span data-lang="es">Rehabilitación especializada tras operación de ligamentos, meniscos o intervenciones musculares.</span>
+          <span data-lang="en">Specialist rehabilitation after ligament, meniscus or muscular surgery.</span>
+        </p>
+      </div>
+
+      <div class="lesion-card">
+        <div class="lesion-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="#E8743B" stroke-width="1.8"/><path d="M12 8v4l3 3" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </div>
+        <h4 class="il">
+          <span data-lang="ca">Dolor crònic</span>
+          <span data-lang="es">Dolor crónico</span>
+          <span data-lang="en">Chronic pain</span>
+        </h4>
+        <p class="il">
+          <span data-lang="ca">Dolor persistent que no millora amb tractaments convencionals. Neuromodulació per reprogram el sistema nerviós.</span>
+          <span data-lang="es">Dolor persistente que no mejora con tratamientos convencionales. Neuromodulación para reprogramar el sistema nervioso.</span>
+          <span data-lang="en">Persistent pain unresponsive to conventional treatment. Neuromodulation to reprogramme the nervous system.</span>
+        </p>
+      </div>
+
+      <div class="lesion-card">
+        <div class="lesion-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h4 class="il">
+          <span data-lang="ca">Overuse i sobrecàrrega</span>
+          <span data-lang="es">Overuse y sobrecarga</span>
+          <span data-lang="en">Overuse injuries</span>
+        </h4>
+        <p class="il">
+          <span data-lang="ca">Lesions per excés d'entrenament en ciclistes, corredors i nedadors. Prevenció i recuperació sense aturar l'activitat.</span>
+          <span data-lang="es">Lesiones por exceso de entrenamiento en ciclistas, corredores y nadadores. Prevención y recuperación sin parar la actividad.</span>
+          <span data-lang="en">Overtraining injuries in cyclists, runners and swimmers. Prevention and recovery without stopping activity.</span>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section" id="sobre">
+  <div class="container">
+    <div class="sobre-inner">
+      <div class="sobre-img r">
+        <img
+          src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80&fit=crop&crop=center"
+          alt="Consulta de fisioterapia avanzada"
+          loading="lazy"
+        />
+        <div class="sobre-img-label">
+          <p class="sil1">Anna Tubau</p>
+          <p class="sil2 il">
+            <span data-lang="ca">Col·legiada nº 10323 · Lesions esportives</span>
+            <span data-lang="es">Colegiada nº 10323 · Lesiones deportivas</span>
+            <span data-lang="en">Reg. nº 10323 · Sports injuries</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="sobre-content r">
+        <p class="section-eyebrow il">
+          <span data-lang="ca">Sobre mi</span>
+          <span data-lang="es">Sobre mí</span>
+          <span data-lang="en">About me</span>
+        </p>
+        <h2 class="section-h il">
+          <span data-lang="ca">Tracte <em style="font-style:italic;color:var(--orange)">individualitzat</em>,<br/>resultats reals</span>
+          <span data-lang="es">Trato <em style="font-style:italic;color:var(--orange)">individualizado</em>,<br/>resultados reales</span>
+          <span data-lang="en">Personalised <em style="font-style:italic;color:var(--orange)">care</em>,<br/>real results</span>
+        </h2>
+        <p class="section-sub il">
+          <span data-lang="ca">Tractem a cada pacient de manera individualitzada, combinant les tècniques més efectives per resoldre en el menor temps possible la seva patologia.</span>
+          <span data-lang="es">Tratamos a cada paciente de manera individualizada, combinando las técnicas más efectivas para resolver en el menor tiempo posible su patología.</span>
+          <span data-lang="en">We treat every patient individually, combining the most effective techniques to resolve their condition in the shortest time possible.</span>
+        </p>
+
+        <div class="sobre-list">
+          <div class="sobre-item">
+            <span class="si-num">01</span>
+            <div class="si-text">
+              <h4 class="il">
+                <span data-lang="ca">Diagnòstic precís</span>
+                <span data-lang="es">Diagnóstico preciso</span>
+                <span data-lang="en">Precise diagnosis</span>
+              </h4>
+              <p class="il">
+                <span data-lang="ca">Amb ecografia en consulta identifico exactament on és el problema. Sense suposicions.</span>
+                <span data-lang="es">Con ecografía en consulta identifico exactamente dónde está el problema. Sin suposiciones.</span>
+                <span data-lang="en">With in-clinic ultrasound I identify exactly where the problem is. No guesswork.</span>
+              </p>
+            </div>
+          </div>
+          <div class="sobre-item">
+            <span class="si-num">02</span>
+            <div class="si-text">
+              <h4 class="il">
+                <span data-lang="ca">Recuperació ràpida</span>
+                <span data-lang="es">Recuperación rápida</span>
+                <span data-lang="en">Fast recovery</span>
+              </h4>
+              <p class="il">
+                <span data-lang="ca">L'objectiu no és el benestar a la consulta. És que tornis a entrenar, a competir, a viure sense dolor.</span>
+                <span data-lang="es">El objetivo no es el bienestar en la consulta. Es que vuelvas a entrenar, a competir, a vivir sin dolor.</span>
+                <span data-lang="en">The goal isn't comfort in the clinic. It's getting you back training, competing and living without pain.</span>
+              </p>
+            </div>
+          </div>
+          <div class="sobre-item">
+            <span class="si-num">03</span>
+            <div class="si-text">
+              <h4 class="il">
+                <span data-lang="ca">Tecnologia de primer nivell</span>
+                <span data-lang="es">Tecnología de primer nivel</span>
+                <span data-lang="en">First-level technology</span>
+              </h4>
+              <p class="il">
+                <span data-lang="ca">Ecografia, EPI, neuromodulació i diatèrmia profunda — les mateixes tècniques dels millors equips mèdics esportius.</span>
+                <span data-lang="es">Ecografía, EPI, neuromodulación y diatermia profunda — las mismas técnicas de los mejores equipos médicos deportivos.</span>
+                <span data-lang="en">Ultrasound, EPI, neuromodulation and deep diathermy — the same techniques used by elite sports medical teams.</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="section section-alt" id="testimonios">
+  <div class="container">
+    <div class="sh r" style="text-align:center">
+      <p class="section-eyebrow il">
+        <span data-lang="ca">Testimonis</span>
+        <span data-lang="es">Testimonios</span>
+        <span data-lang="en">Reviews</span>
+      </p>
+      <h2 class="section-h il">
+        <span data-lang="ca">El que diuen els pacients</span>
+        <span data-lang="es">Lo que dicen los pacientes</span>
+        <span data-lang="en">What patients say</span>
+      </h2>
+    </div>
+    <div class="test-grid">
+
+      <div class="test-card r">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-q" data-lang="ca">"Vaig arribar amb una ruptura fibril·lar i els metges em donaven 6 setmanes. Amb l'Anna vaig tornar a córrer en 3. Ecografia des del primer dia, tractament exacte, sense temps perdut."</p>
+        <p class="test-q" data-lang="es">"Llegué con una rotura fibrilar y los médicos me daban 6 semanas. Con Anna volví a correr en 3. Ecografía desde el primer día, tratamiento exacto, sin tiempo perdido."</p>
+        <p class="test-q" data-lang="en">"I came in with a muscle tear and doctors gave me 6 weeks. With Anna I was running again in 3. Ultrasound from day one, precise treatment, no time wasted."</p>
+        <div class="test-who">
+          <div class="test-ava">M</div>
+          <div>
+            <p class="test-name">Marc R.</p>
+            <p class="test-role il">
+              <span data-lang="ca">Corredor de muntanya · Terrassa</span>
+              <span data-lang="es">Corredor de montaña · Terrassa</span>
+              <span data-lang="en">Trail runner · Terrassa</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="test-card r">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-q" data-lang="ca">"Tendinitis rotuliana de 2 anys. En altres llocs, massatge i estiraments. L'Anna va fer EPI guiada per ecografia i en 5 sessions vaig poder tornar a entrenar sense dolor."</p>
+        <p class="test-q" data-lang="es">"Tendinitis rotuliana de 2 años. En otros sitios, masaje y estiramientos. Anna hizo EPI guiada por ecografía y en 5 sesiones volví a entrenar sin dolor."</p>
+        <p class="test-q" data-lang="en">"Patellar tendinitis for 2 years. Other places gave massage and stretches. Anna did ultrasound-guided EPI and in 5 sessions I was training pain-free."</p>
+        <div class="test-who">
+          <div class="test-ava">L</div>
+          <div>
+            <p class="test-name">Laura P.</p>
+            <p class="test-role il">
+              <span data-lang="ca">Ciclista amateur · Sabadell</span>
+              <span data-lang="es">Ciclista amateur · Sabadell</span>
+              <span data-lang="en">Amateur cyclist · Sabadell</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="test-card r">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-q" data-lang="ca">"Esguinç greu de turmell. Anna va combinar tècniques manipulatives, diatèrmia i exercici progressiu. Sap exactament fins on pot anar i quan parar. Professional de primer nivell."</p>
+        <p class="test-q" data-lang="es">"Esguince grave de tobillo. Anna combinó técnicas manipulativas, diatermia y ejercicio progresivo. Sabe exactamente hasta dónde llegar y cuándo parar. Profesional de primer nivel."</p>
+        <p class="test-q" data-lang="en">"Severe ankle sprain. Anna combined manual therapy, diathermy and progressive exercise. She knows exactly how far to push. Top-level professional."</p>
+        <div class="test-who">
+          <div class="test-ava">J</div>
+          <div>
+            <p class="test-name">Jordi S.</p>
+            <p class="test-role il">
+              <span data-lang="ca">Futbolista · Terrassa FC</span>
+              <span data-lang="es">Futbolista · Terrassa FC</span>
+              <span data-lang="en">Footballer · Terrassa FC</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BANNER WA -->
+<div class="banner">
+  <div style="max-width:640px;margin:0 auto">
+    <h2 class="il">
+      <span data-lang="ca">No esperes que empitjori.</span>
+      <span data-lang="es">No esperes a que empeore.</span>
+      <span data-lang="en">Don't wait until it gets worse.</span>
+    </h2>
+    <p class="il">
+      <span data-lang="ca">Resposta ràpida per WhatsApp. Primera visita sense compromís.</span>
+      <span data-lang="es">Respuesta rápida por WhatsApp. Primera visita sin compromiso.</span>
+      <span data-lang="en">Quick WhatsApp reply. First visit with no commitment.</span>
+    </p>
+    <a href="https://wa.me/34670831112" class="btn-wa" target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" fill="#E8743B"/>
+        <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.533 5.854L.057 23.944a.5.5 0 00.599.6l6.207-1.46A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.805 9.805 0 01-5.028-1.381l-.36-.214-3.734.879.941-3.637-.234-.373A9.764 9.764 0 012.182 12C2.182 6.573 6.573 2.182 12 2.182c5.427 0 9.818 4.391 9.818 9.818 0 5.427-4.391 9.818-9.818 9.818z" fill="#E8743B"/>
+      </svg>
+      670 83 11 12
+    </a>
+  </div>
+</div>
+
+<!-- UBICACIÓN -->
+<section class="section" id="ubicacion">
+  <div class="container">
+    <div class="sh r">
+      <p class="section-eyebrow il">
+        <span data-lang="ca">On ens trobaràs</span>
+        <span data-lang="es">Dónde encontrarnos</span>
+        <span data-lang="en">Find us</span>
+      </p>
+      <h2 class="section-h il">
+        <span data-lang="ca">Consulta a Terrassa</span>
+        <span data-lang="es">Consulta en Terrassa</span>
+        <span data-lang="en">Clinic in Terrassa</span>
+      </h2>
+    </div>
+    <div class="ubic-inner">
+      <div class="ubic-rows r">
+        <div class="ubic-row">
+          <div class="ubic-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke="#E8743B" stroke-width="1.8"/>
+              <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke="#E8743B" stroke-width="1.8"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="il">
+              <span data-lang="ca">Adreça</span>
+              <span data-lang="es">Dirección</span>
+              <span data-lang="en">Address</span>
+            </h4>
+            <p>Carrer Cremat, 29, 1º 2a<br/>08221 Terrassa, Barcelona</p>
+          </div>
+        </div>
+        <div class="ubic-row">
+          <div class="ubic-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4>WhatsApp</h4>
+            <a href="https://wa.me/34670831112">670 83 11 12</a>
+          </div>
+        </div>
+        <div class="ubic-row">
+          <div class="ubic-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="il">
+              <span data-lang="ca">Col·legiada</span>
+              <span data-lang="es">Colegiada</span>
+              <span data-lang="en">Registered</span>
+            </h4>
+            <p>nº 10323 – Col·legi de Fisioterapeutes de Catalunya</p>
+          </div>
+        </div>
+        <div class="ubic-row">
+          <div class="ubic-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <circle cx="12" cy="12" r="10" stroke="#E8743B" stroke-width="1.8"/>
+              <path d="M12 6v6l4 2" stroke="#E8743B" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div>
+            <h4 class="il">
+              <span data-lang="ca">Horaris</span>
+              <span data-lang="es">Horarios</span>
+              <span data-lang="en">Hours</span>
+            </h4>
+            <p class="il">
+              <span data-lang="ca">Dilluns – Divendres · Amb cita prèvia</span>
+              <span data-lang="es">Lunes – Viernes · Con cita previa</span>
+              <span data-lang="en">Monday – Friday · By appointment</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-box r">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2988.8640474065!2d2.003591!3d41.562793!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12a4958e3e2fe405%3A0x0!2sCarrer%20Cremat%2C%2029%2C%20Terrassa!5e0!3m2!1ses!2ses!4v1700000000000"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Localización Anna Tubau Fisioterapia">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="sh r" style="text-align:center">
+      <p class="section-eyebrow il">
+        <span data-lang="ca">Preguntes freqüents</span>
+        <span data-lang="es">Preguntas frecuentes</span>
+        <span data-lang="en">FAQ</span>
+      </p>
+      <h2 class="section-h il">
+        <span data-lang="ca">Tot el que necessites saber</span>
+        <span data-lang="es">Todo lo que necesitas saber</span>
+        <span data-lang="en">Everything you need to know</span>
+      </h2>
+    </div>
+    <div class="faq-list r">
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="il">
+            <span data-lang="ca">Necessito derivació mèdica per venir?</span>
+            <span data-lang="es">¿Necesito derivación médica para venir?</span>
+            <span data-lang="en">Do I need a medical referral to come?</span>
+          </span>
+          <span class="faq-icon"><svg viewBox="0 0 14 14" fill="none"><path d="M7 2v10M2 7h10" stroke="#555" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a">
+          <p class="faq-a-inner il">
+            <span data-lang="ca">No. Pots venir directament sense necessitat de derivació. La fisioterapia és una disciplina sanitària independent. Simplement contacta'ns i concertem una primera visita.</span>
+            <span data-lang="es">No. Puedes venir directamente sin necesidad de derivación. La fisioterapia es una disciplina sanitaria independiente. Simplemente contáctanos y concertamos una primera visita.</span>
+            <span data-lang="en">No. You can come directly without a referral. Physiotherapy is an independent health discipline. Simply contact us and we'll arrange a first visit.</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="il">
+            <span data-lang="ca">Quant dura una sessió?</span>
+            <span data-lang="es">¿Cuánto dura una sesión?</span>
+            <span data-lang="en">How long does a session last?</span>
+          </span>
+          <span class="faq-icon"><svg viewBox="0 0 14 14" fill="none"><path d="M7 2v10M2 7h10" stroke="#555" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a">
+          <p class="faq-a-inner il">
+            <span data-lang="ca">La primera visita dura entre 45 i 60 minuts, ja que inclou la valoració completa amb ecografia i la planificació del tractament. Les sessions de seguiment duren entre 30 i 45 minuts.</span>
+            <span data-lang="es">La primera visita dura entre 45 y 60 minutos, ya que incluye la valoración completa con ecografía y la planificación del tratamiento. Las sesiones de seguimiento duran entre 30 y 45 minutos.</span>
+            <span data-lang="en">The first visit lasts 45 to 60 minutes, as it includes a full ultrasound assessment and treatment planning. Follow-up sessions last 30 to 45 minutes.</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="il">
+            <span data-lang="ca">Quantes sessions necessitaré?</span>
+            <span data-lang="es">¿Cuántas sesiones necesitaré?</span>
+            <span data-lang="en">How many sessions will I need?</span>
+          </span>
+          <span class="faq-icon"><svg viewBox="0 0 14 14" fill="none"><path d="M7 2v10M2 7h10" stroke="#555" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a">
+          <p class="faq-a-inner il">
+            <span data-lang="ca">Depèn de la lesió i de l'estat del pacient. L'objectiu és sempre reduir al màxim el nombre de sessions. En la primera visita t'explicaré una estimació realista basada en el teu diagnòstic.</span>
+            <span data-lang="es">Depende de la lesión y del estado del paciente. El objetivo es siempre reducir al máximo el número de sesiones. En la primera visita te explicaré una estimación realista basada en tu diagnóstico.</span>
+            <span data-lang="en">It depends on the injury and the patient's condition. The goal is always to minimise the number of sessions. At the first visit I'll give you a realistic estimate based on your diagnosis.</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="il">
+            <span data-lang="ca">L'EPI és dolorosa?</span>
+            <span data-lang="es">¿La EPI es dolorosa?</span>
+            <span data-lang="en">Is EPI painful?</span>
+          </span>
+          <span class="faq-icon"><svg viewBox="0 0 14 14" fill="none"><path d="M7 2v10M2 7h10" stroke="#555" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a">
+          <p class="faq-a-inner il">
+            <span data-lang="ca">Durant l'aplicació pot produir una sensació d'espasme muscular local que dura uns pocs segons. Es tolera bé i desapareix ràpidament. Les 24-48 hores posteriors pot haver-hi una lleugera molèstia que és senyal que el teixit s'està regenerant.</span>
+            <span data-lang="es">Durante la aplicación puede producir una sensación de espasmo muscular local que dura unos pocos segundos. Se tolera bien y desaparece rápidamente. Las 24-48 horas posteriores puede haber una ligera molestia que es señal de que el tejido se está regenerando.</span>
+            <span data-lang="en">During application it can produce a local muscle spasm sensation lasting a few seconds. It's well tolerated and disappears quickly. The following 24-48 hours there may be mild discomfort, which is a sign that the tissue is regenerating.</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          <span class="il">
+            <span data-lang="ca">Podeu tractar lesions antigues que no han millorat en altres llocs?</span>
+            <span data-lang="es">¿Podéis tratar lesiones antiguas que no han mejorado en otros sitios?</span>
+            <span data-lang="en">Can you treat old injuries that haven't improved elsewhere?</span>
+          </span>
+          <span class="faq-icon"><svg viewBox="0 0 14 14" fill="none"><path d="M7 2v10M2 7h10" stroke="#555" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        </button>
+        <div class="faq-a">
+          <p class="faq-a-inner il">
+            <span data-lang="ca">Sí. Molts pacients arriben amb lesions cronificades que no han respost a tractaments convencionals. La combinació de diagnòstic ecogràfic + tècniques com EPI o neuromodulació permet abordar casos complexos que altres abordatges no han pogut resoldre.</span>
+            <span data-lang="es">Sí. Muchos pacientes llegan con lesiones cronificadas que no han respondido a tratamientos convencionales. La combinación de diagnóstico ecográfico + técnicas como EPI o neuromodulación permite abordar casos complejos que otros enfoques no han podido resolver.</span>
+            <span data-lang="en">Yes. Many patients arrive with chronic injuries that haven't responded to conventional treatment. The combination of ultrasound diagnosis + techniques like EPI or neuromodulation allows us to tackle complex cases that other approaches couldn't resolve.</span>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- RESERVA -->
+<section class="section section-alt" id="reserva">
+  <div class="container">
+    <div class="sh r" style="text-align:center">
+      <p class="section-eyebrow il">
+        <span data-lang="ca">Reserva en línia</span>
+        <span data-lang="es">Reserva online</span>
+        <span data-lang="en">Book online</span>
+      </p>
+      <h2 class="section-h il">
+        <span data-lang="ca">Tria el teu horari</span>
+        <span data-lang="es">Elige tu horario</span>
+        <span data-lang="en">Choose your time slot</span>
+      </h2>
+      <p class="section-sub il" style="margin:14px auto 0">
+        <span data-lang="ca">Reserva directament. Si tens dubtes, escriu primer per WhatsApp.</span>
+        <span data-lang="es">Reserva directamente. Si tienes dudas, escribe primero por WhatsApp.</span>
+        <span data-lang="en">Book directly. If you have questions, WhatsApp us first.</span>
+      </p>
+    </div>
+    <div class="cal-wrap r">
+      <div class="calendly-inline-widget" data-url="https://calendly.com/elreda1998/fisioterapia-anabel-salazar-clone?primary_color=E8743B" style="min-width:320px;height:700px;"></div>
+      <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <p class="n1">Anna Tubau</p>
+      <p class="n2 il">
+        <span data-lang="ca">Fisioteràpia Avançada</span>
+        <span data-lang="es">Fisioterapia Avanzada</span>
+        <span data-lang="en">Advanced Physiotherapy</span>
+      </p>
+      <p class="il">
+        <span data-lang="ca">Especialista en lesions esportives a Terrassa. Tractament individualitzat i tecnologia de precisió.</span>
+        <span data-lang="es">Especialista en lesiones deportivas en Terrassa. Tratamiento individualizado y tecnología de precisión.</span>
+        <span data-lang="en">Sports injury specialist in Terrassa. Personalised treatment and precision technology.</span>
+      </p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/fisioterapia_anna_tubau/" target="_blank" rel="noopener" aria-label="Instagram de Anna Tubau Fisioterapia">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="2" width="20" height="20" rx="6" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.8"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+          </svg>
+          @fisioterapia_anna_tubau
+        </a>
+      </div>
+    </div>
+    <div class="fc">
+      <h4 class="il">
+        <span data-lang="ca">Serveis</span>
+        <span data-lang="es">Servicios</span>
+        <span data-lang="en">Services</span>
+      </h4>
+      <ul>
+        <li><a href="#tecnicas" class="il">
+          <span data-lang="ca">Ecografia</span>
+          <span data-lang="es">Ecografía</span>
+          <span data-lang="en">Ultrasound</span>
+        </a></li>
+        <li><a href="#tecnicas">EPI</a></li>
+        <li><a href="#tecnicas" class="il">
+          <span data-lang="ca">Neuromodulació</span>
+          <span data-lang="es">Neuromodulación</span>
+          <span data-lang="en">Neuromodulation</span>
+        </a></li>
+        <li><a href="#tecnicas" class="il">
+          <span data-lang="ca">Punció seca</span>
+          <span data-lang="es">Punción seca</span>
+          <span data-lang="en">Dry needling</span>
+        </a></li>
+        <li><a href="#tecnicas" class="il">
+          <span data-lang="ca">Diatèrmia profunda</span>
+          <span data-lang="es">Diatermia profunda</span>
+          <span data-lang="en">Deep diathermy</span>
+        </a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h4 class="il">
+        <span data-lang="ca">Contacte</span>
+        <span data-lang="es">Contacto</span>
+        <span data-lang="en">Contact</span>
+      </h4>
+      <ul>
+        <li><a href="https://wa.me/34670831112">670 83 11 12</a></li>
+        <li><a href="#ubicacion">Carrer Cremat, 29</a></li>
+        <li><a href="#ubicacion">Terrassa, Barcelona</a></li>
+        <li><a href="#reserva" class="il">
+          <span data-lang="ca">Reservar cita</span>
+          <span data-lang="es">Reservar cita</span>
+          <span data-lang="en">Book appointment</span>
+        </a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bot">
+    <span>© 2025 Anna Tubau – Fisioterapia Avanzada · Colegiada nº 10323</span>
+    <span class="il">
+      <span data-lang="ca">Tots els drets reservats</span>
+      <span data-lang="es">Todos los derechos reservados</span>
+      <span data-lang="en">All rights reserved</span>
+    </span>
+  </div>
+</footer>
+
+<!-- WA FLOAT -->
+<a href="https://wa.me/34670831112" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+    <path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.558 4.121 1.533 5.854L.057 23.944a.5.5 0 00.599.6l6.207-1.46A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.805 9.805 0 01-5.028-1.381l-.36-.214-3.734.879.941-3.637-.234-.373A9.764 9.764 0 012.182 12C2.182 6.573 6.573 2.182 12 2.182c5.427 0 9.818 4.391 9.818 9.818 0 5.427-4.391 9.818-9.818 9.818z"/>
+  </svg>
+</a>
+
+<script>
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('.lb').forEach(b => b.classList.toggle('active', b.dataset.t === lang));
+    localStorage.setItem('at-lang', lang);
+  }
+
+  (function() {
+    const s = localStorage.getItem('at-lang');
+    if (s && ['ca','es','en'].includes(s)) setLang(s);
+  })();
+
+  function toggleMenu() {
+    document.getElementById('mobMenu').classList.toggle('open');
+  }
+  document.addEventListener('click', e => {
+    const m = document.getElementById('mobMenu');
+    if (m.classList.contains('open') && !m.contains(e.target) && !document.getElementById('hbg').contains(e.target))
+      m.classList.remove('open');
+  });
+
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  const ro = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('v'); ro.unobserve(e.target); } });
+  }, { threshold: 0.1, rootMargin: '0px 0px -30px 0px' });
+  document.querySelectorAll('.r').forEach(el => ro.observe(el));
+</script>
+</body>
+</html>
